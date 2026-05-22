@@ -1,0 +1,9 @@
+Here are all standard Unicode chess piece symbols from the Unicode Chess Symbols block:
+
+Piece	White	Unicode	Black	Unicode
+King	♔	    U+2654	♚	    U+265A
+Queen	♕	    U+2655	♛	    U+265B
+Rook	♖	    U+2656	♜	    U+265C
+Bishop	♗	    U+2657	♝	    U+265D
+Knight	♘	    U+2658	♞	    U+265E
+Pawn	♙	    U+2659	♟	    U+265F
